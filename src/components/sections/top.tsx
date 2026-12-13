@@ -1,4 +1,4 @@
-import { createSignal } from 'solid-js';
+import { createSignal, onMount } from 'solid-js';
 import styles from './styles.module.scss';
 import {
 	WSIcon,
@@ -14,6 +14,8 @@ export default function Top() {
 		setSpinning(false);
 		requestAnimationFrame(() => setSpinning(true));
 	};
+
+	onMount(spin);
 
 	return (
 		<header class={styles.header} id="header">

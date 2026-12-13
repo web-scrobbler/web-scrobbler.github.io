@@ -34,43 +34,43 @@
   "node_modules/solid-start/server/ServerContext.tsx": [
   ],
   "node_modules/solid-start/server/components/HttpStatusCode.tsx": [
-    "/assets/_...404_-2254d8c7.js"
+    "/assets/_...404_-e470c73b.js"
   ],
   "node_modules/solid-start/server/types.tsx": [
   ],
   "src/assets/icons.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/icontags.tsx": [
   ],
   "src/components/metatags.tsx": [
   ],
   "src/components/sections/connectors.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/sections/contributing.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/sections/features.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/sections/footer.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/sections/starter.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/sections/styles.module.scss?used": [
     "/assets/styles.module-a3dc10b1.js",
     "/assets/styles-f1e8b846.css"
   ],
   "src/components/sections/top.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/components/theme/themes.scss": [
   ],
   "src/components/theme/themes.ts": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/entry-client.tsx": [
   ],
@@ -79,12 +79,12 @@
   "src/root.tsx": [
   ],
   "src/routes/[...404].tsx": [
-    "/assets/_...404_-2254d8c7.js"
+    "/assets/_...404_-e470c73b.js"
   ],
   "src/routes/index.tsx": [
-    "/assets/index-cb4be12e.js"
+    "/assets/index-9766117d.js"
   ],
   "src/routes/webhook.tsx": [
-    "/assets/webhook-b594c07d.js"
+    "/assets/webhook-8ce0d56d.js"
   ]
 }

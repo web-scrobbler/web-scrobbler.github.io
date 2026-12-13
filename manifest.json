@@ -18,12 +18,12 @@
       "src/routes/index.tsx",
       "src/routes/webhook.tsx"
     ],
-    "file": "assets/entry-client-76d48a35.js",
+    "file": "assets/entry-client-0cda4d79.js",
     "isEntry": true,
     "src": "src/entry-client.tsx"
   },
   "src/routes/[...404].tsx": {
-    "file": "assets/_...404_-2254d8c7.js",
+    "file": "assets/_...404_-e470c73b.js",
     "imports": [
       "src/entry-client.tsx"
     ],
@@ -31,7 +31,7 @@
     "src": "src/routes/[...404].tsx"
   },
   "src/routes/index.tsx": {
-    "file": "assets/index-cb4be12e.js",
+    "file": "assets/index-9766117d.js",
     "imports": [
       "src/entry-client.tsx",
       "_styles.module-a3dc10b1.js"
@@ -40,7 +40,7 @@
     "src": "src/routes/index.tsx"
   },
   "src/routes/webhook.tsx": {
-    "file": "assets/webhook-b594c07d.js",
+    "file": "assets/webhook-8ce0d56d.js",
     "imports": [
       "src/entry-client.tsx",
       "_styles.module-a3dc10b1.js"
